@@ -13,10 +13,16 @@ Key topics covered:
 
 - Eliminated data breach risks for user identity and debit card by implementing
   Fernet 256-bit authenticated symmetric encryption
-- Designed 9 table database schema by using ORM models and table relationships to execute scalable
-  and secure CRUD operations   
 - Managed user login credentials by applying Passlib, bcrypt password hashing alongside SHA-256        cryptographic hashing
+- Designed 9 table database schema by using ORM models and table relationships to execute scalable
+  and secure CRUD operations  
+- Implemented exception handling and control flow to support reliable data management within           SQLAlchemy ORM relational database  
 
+1.1 Project structure:
+
+- main.py - handles application security logic
+- models.py - manages encrypted data by defining SQLAlchemy models and table relationships
+- hashing.py - manages user login credentials and hashes passwords 
  
 
   
