@@ -34,8 +34,8 @@ Key topics covered:
 
 2.1. Project structure:
 
-main.py - handles application logic
-models.py - stores and manages user data
+- main.py - handles application logic
+- models.py - stores and manages user data
   
  
  
