@@ -22,7 +22,22 @@ Key topics covered:
 
 - main.py - handles application security logic
 - models.py - manages encrypted data by defining SQLAlchemy models and table relationships
-- hashing.py - manages user login credentials and hashes passwords 
+- hashing.py - manages user login credentials and hashes passwords
+
+2. Secure messaging application
+
+- Implemented end-to-end hybrid encryption for a real-time messaging app using AES-256 for fast        sender and receiver message encryption and RSA-2048 (or ECDH) for secure asymmetric key exchange.
+- Managed user login credentials by using SHA-256 cryptographic hashing
+- Developed 5 table relational SQLAlchemy ORM database to store and manage user records by
+  executing full CRUD operations
+- Supported reliable user data management through control flow and exception handling
+
+2.1. Project structure:
+
+main.py - handles application logic
+models.py - stores and manages user data
+  
+ 
  
 
   
