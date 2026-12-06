@@ -11,6 +11,8 @@ Key topics covered:
 
 1. Password manager
 
+1.1. Description: 
+
 - Eliminated data breach risks for user identity and debit card by implementing
   Fernet 256-bit authenticated symmetric encryption
 - Managed user login credentials by applying Passlib, bcrypt password hashing alongside SHA-256        cryptographic hashing
@@ -18,7 +20,7 @@ Key topics covered:
   and secure CRUD operations  
 - Implemented exception handling and control flow to support reliable data management within           SQLAlchemy ORM relational database  
 
-1.1 Project structure:
+1.2 Project structure:
 
 - main.py - handles application security logic
 - models.py - manages encrypted data by defining SQLAlchemy models and table relationships
@@ -26,16 +28,30 @@ Key topics covered:
 
 2. Secure messaging application
 
+2.1. Description: 
+
 - Implemented end-to-end hybrid encryption for a real-time messaging app using AES-256 for fast        sender and receiver message encryption and RSA-2048 (or ECDH) for secure asymmetric key exchange.
 - Managed user login credentials by using SHA-256 cryptographic hashing
 - Developed 5 table relational SQLAlchemy ORM database to store and manage user records by
   executing full CRUD operations
 - Supported reliable user data management through control flow and exception handling
 
-2.1. Project structure:
+2.2. Project structure:
 
-- main.py - handles application logic
+- main.py - handles application logic, user login functionality
 - models.py - stores and manages user data
+
+3. Digital signature manager
+
+3.1. Desription:
+
+- Secured user signatures by utilizing 256-bit authenticated symmetric encryption
+- Managed user data by implementing 3 SQLAlchemy ORM table relationships
+- Maintained application structure by applying coreOOP fundamentals
+
+3.2. Project structure:
+
+- 
   
  
  
