@@ -47,11 +47,15 @@ Key topics covered:
 
 - Secured user signatures by utilizing 256-bit authenticated symmetric encryption
 - Managed user data by implementing 3 SQLAlchemy ORM table relationships
-- Maintained application structure by applying coreOOP fundamentals
+- Managed
+- Maintained application structure by applying core OOP fundamentals
+ 
 
 3.2. Project structure:
 
-- 
+- main.py - stores encrypted signatures
+- login.py - manages user login information
+- models - stores user data 
   
  
  
