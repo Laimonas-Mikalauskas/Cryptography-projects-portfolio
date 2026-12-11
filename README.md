@@ -47,7 +47,6 @@ Key topics covered:
 
 - Secured user signatures by utilizing 256-bit authenticated symmetric encryption
 - Managed user data by implementing 3 SQLAlchemy ORM table relationships
-- Managed
 - Maintained application structure by applying core OOP fundamentals
  
 
