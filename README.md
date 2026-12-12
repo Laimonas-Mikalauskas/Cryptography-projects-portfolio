@@ -9,7 +9,7 @@ Key topics covered:
 - Cryptographic hashing
 - SQLAlchemy ORM models and table relationships
 
-1. Password manager
+1. Password and credential manager
 
 1.1. Description: 
 
