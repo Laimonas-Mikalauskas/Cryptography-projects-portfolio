@@ -45,16 +45,31 @@ Key topics covered:
 
 3.1. Desription:
 
-- Secured user signatures by utilizing 256-bit authenticated symmetric encryption
+- Secured user signatures by utilizing 256-bit authenticated symmetric encryption and RSA asymmetric   encryption
 - Managed user data by implementing 3 SQLAlchemy ORM table relationships
 - Maintained application structure by applying core OOP fundamentals
  
-
 3.2. Project structure:
 
 - main.py - stores encrypted signatures
 - login.py - manages user login information
-- models - stores user data 
+- models - stores user data
+
+4.Encrypted personal journal
+
+4.1. Description:
+
+- Enhanced private journal data security by using authenticated symmetric
+  key encryption
+- Managed private journal user data by implementing 3 SQLAlchemy ORM
+  table models and relationships
+- Developed scalable data encryption functionality by applying OOP
+  principles to design reusable classes
+ 
+4.2. Project structure:
+- main.py - handles diary security logic
+- models.py - stores encrypted diary notes information
+- hashing.py - manages user login information  
   
  
  
