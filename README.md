@@ -69,7 +69,18 @@ Key topics covered:
 4.2. Project structure:
 - main.py - handles diary security logic
 - models.py - stores encrypted diary notes information
-- hashing.py - manages user login information  
+- hashing.py - manages user login information
+
+5. Learning outcome:
+- By implementing 256-bit key authenticated symmetric and RSA asymmetric encryption I
+  practically applied Python data types, formatted console output, control flow, exception handling    as well as OOP fundamentals in secure application development that significantly increased my        practical backend security knowledge
+
+6. Tech stack:
+- Python (OOP, data types, formatted console output, control flow, exception handling)
+- cryptography.Fernet: authenticated symmetric key encryption
+- SHA-256: cryptographic hashing
+- SQLAlchemy ORM: secure application data storage and management   
+    
   
  
  
