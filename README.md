@@ -71,9 +71,13 @@ Key topics covered:
 - models.py - stores encrypted diary notes information
 - hashing.py - manages user login information
 
-5. Learning outcome:
-- By implementing 256-bit key authenticated symmetric and RSA asymmetric encryption I
-  practically applied Python data types, formatted console output, control flow, exception handling    as well as OOP fundamentals in secure application development that significantly increased my        practical backend security knowledge
+5. Key Takeaways & Technical Implementation
+
+• Cryptographic Implementation: Built secure data protection workflows using     256-bit authenticated symmetric encryption and RSA asymmetric key pairs.
+• Object-Oriented Architecture: Structured the application using core OOP principles to separate encryption logic, key management, and user interface handling.
+• Defensive Programming: Implemented robust exception handling and input validation to safely manage invalid keys, corrupted payloads, and runtime errors.
+• CLI Experience: Designed clean, formatted console outputs and control flow to make cryptographic operations intuitive to execute.
+
 
 6. Tech stack:
 - Python (OOP, data types, formatted console output, control flow, exception handling)
