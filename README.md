@@ -82,6 +82,8 @@ Key topics covered:
 6. Tech stack:
 - Python (OOP, data types, formatted console output, control flow, exception handling)
 - cryptography.Fernet: authenticated symmetric key encryption
+- RSA: asymmetric key encryption
+- bcrypt: password hashing
 - SHA-256: cryptographic hashing
 - SQLAlchemy ORM: secure application data storage and management   
     
