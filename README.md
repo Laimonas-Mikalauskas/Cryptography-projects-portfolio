@@ -31,7 +31,7 @@ Key topics covered:
 2.1. Description: 
 
 - Implemented end-to-end hybrid encryption for a real-time messaging app using AES-256 for fast        sender and receiver message encryption and RSA-2048 (or ECDH) for secure asymmetric key exchange.
-- Managed user login credentials by using SHA-256 cryptographic hashing
+- Managed user login credentials by using bcrypt password hashing alongside SHA-256 cryptographic hashing
 - Developed 5 table relational SQLAlchemy ORM database to store and manage user records by
   executing full CRUD operations
 - Supported reliable user data management through control flow and exception handling
